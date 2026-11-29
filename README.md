@@ -5,6 +5,18 @@ This repository provides a **non-normative test instrument** for evaluating how 
 It does **not** measure visibility.  
 It measures **interpretive integrity**.
 
+## Related research publication / Publication de recherche associée
+
+**Book DOI / DOI du livre** [![Book DOI: 10.5281/zenodo.24422492](https://zenodo.org/badge/DOI/10.5281/zenodo.24422492.svg)](https://doi.org/10.5281/zenodo.24422492)
+
+Gautier Dorval (2026). [*Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies*](https://doi.org/10.5281/zenodo.24422492). Version 1.0.0. Zenodo.
+
+**EN.** The monograph discusses reconstruction evaluation, evidence qualification and preliminary situated studies. Cite the book using its DOI; cite this instrument and its runs using their source revision and exact standard reference.
+
+**FR.** La monographie traite de l’évaluation des reconstructions, de la qualification des preuves et d’études préliminaires situées. Le livre se cite par son DOI ; cet instrument et ses exécutions se citent par leur révision source et leur référence exacte du standard.
+
+Complete English and French monographs, evidence dossiers and reproduction archive. [Book citation / Citation du livre (BibTeX)](docs/publications/zenodo-24422492.bib) · [Author ORCID / ORCID de l’auteur](https://orcid.org/0009-0000-2056-3271).
+
 ## Purpose
 
 Modern AI systems do not retrieve facts; they reconstruct meaning under uncertainty.
